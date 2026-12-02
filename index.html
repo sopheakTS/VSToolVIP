@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <meta name="theme-color" content="#0c1439">
+    <link rel="icon" type="image/png" href="https://i.ibb.co/Hj0H5N8/image.png">
+    <link rel="apple-touch-icon" href="https://i.ibb.co/Hj0H5N8/image.png">
     <link rel="manifest" href="./manifest.json">
     <title>VS tools Equipment</title>
     <script src="https://cdn.tailwindcss.com"></script>
@@ -22,8 +24,8 @@
             
             <!-- Logo & Brand -->
             <div class="flex items-center gap-3 cursor-pointer shrink-0 order-1" onclick="showHome()">
-                <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-inner">
-                    <span class="text-[#0c1439] font-black text-2xl tracking-tighter">VS</span>
+                <div class="w-12 h-12 bg-[#d5e2c8] rounded-full overflow-hidden flex items-center justify-center shadow-inner border-2 border-white/20 shrink-0">
+                    <img src="https://i.ibb.co/Hj0H5N8/image.png" alt="VS tools Equipment Logo" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='https://placehold.co/100x100/ffffff/0c1439?text=VS'">
                 </div>
                 <div class="flex flex-col">
                     <h1 class="text-xl md:text-2xl font-extrabold tracking-tight leading-tight">VS tools Equipment</h1>
@@ -355,6 +357,7 @@
                 await fetchGoogleSheetData(true);
 
                 const urlSet = new Set([
+                    'https://i.ibb.co/Hj0H5N8/image.png',
                     ...posters,
                     ...Object.values(brandLogos)
                 ]);
@@ -405,6 +408,7 @@
             try {
                 const cache = await caches.open(IMAGE_CACHE_NAME);
                 const urls = [...new Set([
+                    'https://i.ibb.co/Hj0H5N8/image.png',
                     ...posters,
                     ...Object.values(brandLogos),
                     ...products.map(p => p.linkphoto).filter(u => u && u.startsWith('http'))
